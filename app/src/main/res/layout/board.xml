@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="wrap_content" android:layout_height="wrap_content"
+    android:orientation="vertical">
+    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <androidx.appcompat.widget.AppCompatButton android:id="@+id/cell0" style="@style/Cell" />
+        <androidx.appcompat.widget.AppCompatButton android:id="@+id/cell1" style="@style/Cell" />
+        <androidx.appcompat.widget.AppCompatButton android:id="@+id/cell2" style="@style/Cell" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <androidx.appcompat.widget.AppCompatButton android:id="@+id/cell3" style="@style/Cell" />
+        <androidx.appcompat.widget.AppCompatButton android:id="@+id/cell4" style="@style/Cell" />
+        <androidx.appcompat.widget.AppCompatButton android:id="@+id/cell5" style="@style/Cell" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <androidx.appcompat.widget.AppCompatButton android:id="@+id/cell6" style="@style/Cell" />
+        <androidx.appcompat.widget.AppCompatButton android:id="@+id/cell7" style="@style/Cell" />
+        <androidx.appcompat.widget.AppCompatButton android:id="@+id/cell8" style="@style/Cell" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Хрестики-нолики</string>
+    <string name="logo_description">Логотип додатку</string>
+    <string name="sign_in_title">Авторизація</string>
+    <string name="login_hint">Логін</string>
+    <string name="password_hint">Пароль</string>
+    <string name="sign_in">Увійти</string>
+    <string name="error_empty_login">Введіть логін</string>
+    <string name="error_short_password">Пароль має містити щонайменше 4 символи</string>
+    <string name="player_name">Гравець: %1$s</string>
+    <string name="exit">Вийти</string>
+    <string name="restart">Почати заново</string>
+    <string name="game_over">Гру закінчено</string>
+    <string name="you_won">Ви перемогли!</string>
+    <string name="you_lost">Ви програли</string>
+    <string name="draw">Нічия</string>
+    <string name="ok">Ок</string>
+    <string name="again">Заново</string>
+</resources>

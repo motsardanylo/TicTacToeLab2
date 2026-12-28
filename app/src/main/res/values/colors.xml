@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#3949AB</color>
+    <color name="cell_background">#E8EAF6</color>
+    <color name="mark_player">#1E88E5</color>
+    <color name="mark_computer">#E53935</color>
+    <color name="error">#D32F2F</color>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="screen_padding">24dp</dimen>
+    <dimen name="spacing">12dp</dimen>
+    <dimen name="logo_size">160dp</dimen>
+    <dimen name="title_text">28sp</dimen>
+    <dimen name="body_text">18sp</dimen>
+    <dimen name="mark_text">48sp</dimen>
+    <dimen name="cell_margin">4dp</dimen>
+    <dimen name="cell_radius">12dp</dimen>
+    <dimen name="cell_size">90dp</dimen>
+</resources>
